@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofoliu</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <div class="profil">
+    <img src="poza_profil.jpeg" alt="Poza profil"/>
+    <h1>Sava Tudor Stefan</h1>
+    <p><strong>Computer Science Student & Aspiring Embedded Software Engineer</strong></p>
+    <p>Highly motivated 2nd-year Computer Science Engineering student,
+passionate about software development and technological
+innovation. I am proactive, highly adaptable, and thrive in
+collaborative environments where fast problem-solving is key.
+Seeking a challenging role in the tech industry to apply my
+practical programming skills and continue my professional growth
+alongside a team of experts.</p>
+    <div class="tehnologii">
+      <span>C++</span>
+      <span>Embedded C</span>
+      <span>Networking</span>
+      <span>Java</span>
+      <span>JavaScript</span>
+      <span>Python</span>
+      <span>HTML/CSS</span>
+    </div>
+  </div>
+
+  <h2>Experiență</h2>
+
+  <div class="experienta-item">
+    <h3>Arduino Workshop</h3>
+    <p><strong>Bit Association & NXP</strong></p>
+    <p>April 2026 — May 2026</p>
+    <p>Technologies & Hardware: ESP32 Microcontroller, Arduino IDE, Wi-Fi Protocols, LCD Screens, Sensors (Ultrasonic Distance, DHT11/22
+Humidity & Temperature), Buzzers.
+Participated in a hands-on technical workshop focused on
+building Internet of Things and embedded systems projects.
+Designed and programmed a functional weather station,
+leveraging the ESP32’s Wi-Fi capabilities to handle data
+transmission.
+Gained practical experience in hardware integration, circuit
+wiring, and reading/processing sensor data through code.</p>
+<img src="arduinoworshop.jpeg" alt="Arduino Workshop" style="display: block; max-width: 300px; width: 100%; height: auto; border-radius: 8px; margin: 20px auto; border: 1px solid #ddd;">
+  </div>
+
+  
+  <h2>Educație</h2>
+
+  <div class="educatie-item">
+    <h3>Licență în Informatică</h3>
+    <p><strong>Universitatea "Lucian Blaga" din Sibiu</strong></p>
+    <p>2024 — 2028 (în curs)</p>
+  </div>
+
+  <div class="educatie-item">
+    <h3>Bacalaureat — Matematică-Informatică</h3>
+    <p><strong>Colegiul Național "Octavian Goga"</strong></p>
+    <p>2020 — 2024</p>
+  </div>
+
+  <h2>Portofoliu GitHub</h2>
+
+  <div class="gh-search">
+    <input type="text" id="username" placeholder="Username GitHub (ex: microsoft)"/>
+    <button onclick="loadRepos()">Încarcă proiecte</button>
+  </div>
+
+  <div id="filter-container" style="display: none; margin-bottom: 20px;">
+    <input type="text" id="filter-input" placeholder="Filtrează după limbaj de programare sau nume..." onkeyup="filtreazaInTimpReal()" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+  </div>
+
+  <div id="loading-spinner" class="spinner"></div>
+
+  <div id="mesaj">Introdu un username GitHub și apasă butonul.</div>
+  <div class="repos-grid" id="repos"></div>
+
+  <div style="text-align: center; margin-top: 20px;">
+    <button id="load-more-btn" onclick="incarcaMaiMulte()" style="display: none; padding: 10px 20px; background: #333; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 1rem;">Load more</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
